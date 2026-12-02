@@ -1,0 +1,7 @@
+classpath:D:\lab_devops\lab7-jenkins-ci\sample-java-app\target\classes	1:592cb81dd7ea581b0b7e10f6e3fd5b777fb80f6b0cf7af5b3c32a3a18cb1a375
+classpath:C:\Users\ROG STRIX\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar	210956:1796114421798
+classpath:C:\Users\ROG STRIX\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar	14304:1796114421903
+classpath:C:\Users\ROG STRIX\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar	106232:1796114421903
+classpath:C:\Users\ROG STRIX\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar	6806:1796114421884
+classpath:C:\Users\ROG STRIX\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar	244690:1796114421919
+classpath:C:\Users\ROG STRIX\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar	204821:1796114421907
